@@ -83,3 +83,34 @@ Python | API Integration | JSON | Data Validation | Exception Handling | Backend
 ### Today's Goal
 Build a Python function that accepts a JSON API response and validates its required fields before processing the data.
 
+# December 9, 2026 — Python Rate Limiting
+
+## Topic: API Rate Limiting and Request Control
+
+### Today's Learning
+- Learned the concept of API rate limiting and why it is important in backend development.
+- Understood how excessive requests can overload servers and reduce application performance.
+- Explored request limits based on time intervals.
+- Learned how rate limiting helps prevent accidental request flooding and API abuse.
+- Understood the difference between per-user, per-IP, and global request limits.
+- Studied HTTP 429 (Too Many Requests) response handling.
+- Explored retry strategies and cooldown periods for clients.
+- Learned why rate limiting is important for security, stability, and fair API usage.
+
+### Practical Knowledge
+A basic rate-limiting workflow:
+1. Receive an incoming request.
+2. Identify the user or client.
+3. Check the request count within the current time window.
+4. Allow the request if the limit is not exceeded.
+5. Reject excessive requests with a suitable response.
+6. Reset or update the request counter as the time window changes.
+
+### Key Takeaway
+Rate limiting improves backend reliability, protects resources, and ensures controlled access to APIs.
+
+### Skills Practiced
+Python | Backend Development | API Security | Request Handling | HTTP Status Codes | Performance Management
+
+### Today's Goal
+Understand and implement a basic Python rate limiter using a time window and request counter.
