@@ -114,3 +114,36 @@ Python | Backend Development | API Security | Request Handling | HTTP Status Cod
 
 ### Today's Goal
 Understand and implement a basic Python rate limiter using a time window and request counter.
+
+# December 10, 2026 — Python Database Transactions
+
+## Topic: Database Transactions and Data Integrity
+
+### Today's Learning
+- Learned the concept of database transactions in backend development.
+- Understood the ACID properties: Atomicity, Consistency, Isolation, and Durability.
+- Explored how transactions maintain database consistency during multiple operations.
+- Learned the purpose of COMMIT and ROLLBACK.
+- Understood how partial failures can affect database operations.
+- Studied transaction handling in Python database applications.
+- Learned why related database operations should be grouped into a single transaction.
+- Explored the importance of reliable error handling during database updates.
+
+### Practical Knowledge
+A basic transaction workflow:
+1. Establish a database connection.
+2. Begin a transaction.
+3. Execute related database operations.
+4. Validate the results.
+5. Commit changes if everything succeeds.
+6. Roll back changes if an operation fails.
+7. Close the connection safely.
+
+### Key Takeaway
+Database transactions help maintain data integrity and reliability by ensuring that related operations succeed or fail as a single unit.
+
+### Skills Practiced
+Python | SQL | Database Management | Transactions | ACID Properties | Data Integrity | Backend Development
+
+### Today's Goal
+Understand how Python manages database transactions and implement a simple transaction workflow with proper commit and rollback handling.
