@@ -147,3 +147,36 @@ Python | SQL | Database Management | Transactions | ACID Properties | Data Integ
 
 ### Today's Goal
 Understand how Python manages database transactions and implement a simple transaction workflow with proper commit and rollback handling.
+
+# December 11, 2026 — Python Caching Strategies
+
+## Topic: Caching and Performance Optimization in Python
+
+### Today's Learning
+- Learned the concept of caching and its role in application performance optimization.
+- Understood how caching reduces repeated computations and unnecessary database queries.
+- Explored Python's built-in `functools.lru_cache` for caching function results.
+- Learned the difference between in-memory caching and persistent storage.
+- Understood cache hits, cache misses, and cache invalidation.
+- Studied how caching can improve API response times and reduce backend workload.
+- Explored the importance of cache expiration and memory management.
+- Learned why frequently changing data requires careful caching strategies.
+
+### Practical Knowledge
+A basic caching workflow:
+1. Receive a request.
+2. Check whether the required data exists in the cache.
+3. Return cached data if available.
+4. Fetch fresh data if the cache misses.
+5. Store the result in the cache.
+6. Return the result to the user.
+7. Invalidate or refresh cached data when necessary.
+
+### Key Takeaway
+Caching improves application performance, reduces repeated operations, and makes backend systems more efficient when implemented with proper expiration and invalidation strategies.
+
+### Skills Practiced
+Python | Caching | Performance Optimization | API Development | Backend Engineering | Memory Management
+
+### Today's Goal
+Implement a Python function using `functools.lru_cache` and compare repeated function calls with and without caching.
