@@ -257,3 +257,20 @@ I believe in learning by building, improving through challenges, and staying con
 **One day at a time. One project at a time. One step closer to my vision.**
 
 #DailyDeveloperJournal #GitHubJourney #Python #ArtificialIntelligence #AIEngineering #Flask #Supabase #Botpress #CyberSecurity #ScamShieldAI #BackendDevelopment #GitHubContribution #BuildInPublic #StartupJourney
+
+---
+
+### 📅 December 14, 2026 — Technical Log & Takeaways
+
+#### ✅ Completed Today
+- **C Programming (`python-c-projects`)**: Documented Dynamic Memory Allocation (`malloc`, `calloc`, `realloc`, `free`) with comparison tables and memory management concepts.
+- **Scam Shield AI**: Reviewed Flask API routes and Supabase authentication flow for better error handling.
+- **GitHub Consistency**: Updated and structured daily learning logs in `Daily-Learning-Journal`.
+
+#### 🧩 Key Technical Takeaway
+- Using a temporary pointer during `realloc()` prevents losing the original memory reference if reallocation fails (`NULL` return), avoiding memory leaks in C programs.
+
+#### ⏭️ Next Up (Tomorrow's Focus)
+- [ ] Add runnable C examples and pointer-DMA practice problems to `C programming 2`.
+- [ ] Test Botpress webhook responses with local Flask endpoints via `ngrok`.
+- [ ] Push updated documentation and verify commit history.
