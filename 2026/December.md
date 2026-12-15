@@ -274,3 +274,20 @@ I believe in learning by building, improving through challenges, and staying con
 - [ ] Add runnable C examples and pointer-DMA practice problems to `C programming 2`.
 - [ ] Test Botpress webhook responses with local Flask endpoints via `ngrok`.
 - [ ] Push updated documentation and verify commit history.
+
+---
+
+### 📅 December 15, 2026 — Technical Log & Takeaways
+
+#### ✅ Completed Today
+- **C Programming (`python-c-projects`)**: Added runnable C code examples, pointer-DMA practice problems, and expanded notes covering Structures (`struct`), Unions (`union`), and File Handling (`fopen`, `fprintf`, `fgets`, `fclose`).
+- **Scam Shield AI**: Exposed the local Flask server via `ngrok` and tested live Botpress webhook responses to verify end-to-end message scanning and JSON payload handling.
+- **GitHub Consistency**: Committed updated documentation, verified repository commit history, and logged daily progress in `Daily-Learning-Journal`.
+
+#### 🧩 Key Technical Takeaway
+- Always verify webhook payload structures and return explicit HTTP status codes (`200 OK` or `400 Bad Request`) in Flask endpoints so external agents like Botpress handle timeouts and malformed requests cleanly without breaking conversation flows.
+
+#### ⏭️ Next Up (Tomorrow's Focus)
+- [ ] Implement Linked List operations (insertion, traversal, deletion) using `struct` and `malloc()` in C.
+- [ ] Add rate limiting and input sanitization to the Scam Shield AI Flask API routes.
+- [ ] Review Supabase query performance and update project README documentation.
