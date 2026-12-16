@@ -291,3 +291,20 @@ I believe in learning by building, improving through challenges, and staying con
 - [ ] Implement Linked List operations (insertion, traversal, deletion) using `struct` and `malloc()` in C.
 - [ ] Add rate limiting and input sanitization to the Scam Shield AI Flask API routes.
 - [ ] Review Supabase query performance and update project README documentation.
+
+---
+
+### 📅 December 16, 2026 — Technical Log & Takeaways
+
+#### ✅ Completed Today
+- **C Programming (`python-c-projects`)**: Implemented singly Linked List operations (insertion, traversal, deletion) using `struct` and `malloc()`, and documented Command-Line Arguments (`argc`, `argv`) alongside Standard Error Streams (`stderr`, `errno`, `perror()`) in `C programming 2`.
+- **Scam Shield AI**: Added rate limiting and input sanitization to the Flask API routes to protect endpoints against spam requests and malformed payloads.
+- **Database & Documentation**: Reviewed Supabase query performance, updated project README documentation, and logged daily progress in `Daily-Learning-Journal`.
+
+#### 🧩 Key Technical Takeaway
+- Always redirect diagnostic errors to `stderr` instead of `stdout` in C so error messages remain visible and isolated even when standard program output is piped or redirected to a file.
+
+#### ⏭️ Next Up (Tomorrow's Focus)
+- [ ] Practice doubly linked list insertion/deletion and basic stack/queue implementations in C.
+- [ ] Test rate-limiting responses (`429 Too Many Requests`) and edge-case sanitization on Scam Shield AI endpoints.
+- [ ] Refactor repetitive Flask validation logic into reusable middleware or decorators.
