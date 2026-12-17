@@ -308,3 +308,20 @@ I believe in learning by building, improving through challenges, and staying con
 - [ ] Practice doubly linked list insertion/deletion and basic stack/queue implementations in C.
 - [ ] Test rate-limiting responses (`429 Too Many Requests`) and edge-case sanitization on Scam Shield AI endpoints.
 - [ ] Refactor repetitive Flask validation logic into reusable middleware or decorators.
+
+---
+
+### 📅 December 17, 2026 — Technical Log & Takeaways
+
+#### ✅ Completed Today
+- **C Programming (`python-c-projects`)**: Practiced doubly linked list insertion/deletion operations and implemented basic Stack (LIFO) and Queue (FIFO) data structures using `struct` and pointers.
+- **Scam Shield AI**: Tested API rate-limiting behavior (`429 Too Many Requests`) and validated edge-case input sanitization across Flask endpoints.
+- **Backend Refactoring**: Refactored repetitive Flask request validation logic into reusable decorators/middleware to keep route handlers cleaner and easier to maintain.
+
+#### 🧩 Key Technical Takeaway
+- Centralizing input validation in Flask decorators or middleware eliminates duplicate boilerplate across routes and ensures consistent error responses (`400 Bad Request` / `429 Too Many Requests`) before requests reach core business logic.
+
+#### ⏭️ Next Up (Tomorrow's Focus)
+- [ ] Solve 2–3 practice problems combining Stacks/Queues with linked lists or arrays in C.
+- [ ] Add structured logging for rate-limit triggers and rejected payloads in Scam Shield AI.
+- [ ] Review and update unit tests / edge-case checks for refactored Flask routes.
