@@ -325,3 +325,31 @@ I believe in learning by building, improving through challenges, and staying con
 - [ ] Solve 2–3 practice problems combining Stacks/Queues with linked lists or arrays in C.
 - [ ] Add structured logging for rate-limit triggers and rejected payloads in Scam Shield AI.
 - [ ] Review and update unit tests / edge-case checks for refactored Flask routes.
+
+---
+
+### 📅 December 18, 2026 — Technical Log & Takeaways
+#### ✅ Completed Today
+- **C Programming (`python-c-projects`)**: Solved practice problems combining Stacks/Queues with linked lists or arrays.
+- **Scam Shield AI**: Added structured logging for rate-limit triggers and rejected payloads.
+- **Backend & Testing**: Reviewed and updated unit tests / edge-case checks for refactored Flask routes.
+
+#### 🧩 Key Technical Takeaway
+- Structured logs on rejected or rate-limited payloads make debugging Flask/webhook edge cases much faster than relying on console prints.
+
+#### ⏭️ Next Up (Tomorrow's Focus)
+- [ ] Document final notes for the week in `Daily-Learning-Journal`.
+- [ ] Verify Supabase/Flask deployment health and pending PRs/issues.
+
+---
+
+### 📅 December 19, 2026 — Technical Log & Takeaways
+#### ✅ Completed Today
+- **Journal Maintenance**: Prepared the December 19 log entry in `Daily-Learning-Journal`.
+- **Notes**: *(Add what you actually shipped in C, Flask, Supabase, or Scam Shield AI today.)*
+
+#### 🧩 Key Technical Takeaway
+- *(Add today's main engineering takeaway.)*
+
+#### ⏭️ Next Up (Tomorrow's Focus)
+- [ ] *(Add Dec 20 tasks.)*
