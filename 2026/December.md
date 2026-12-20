@@ -353,3 +353,30 @@ I believe in learning by building, improving through challenges, and staying con
 
 #### ⏭️ Next Up (Tomorrow's Focus)
 - [ ] *(Add Dec 20 tasks.)*
+
+---
+
+### 📅 December 19, 2026 — Technical Log & Takeaways
+#### ✅ Completed Today
+- **Journal Maintenance**: Updated the December 19 log entry in `Daily-Learning-Journal`.
+- **Notes**: Documented progress across C, Flask, Supabase, and Scam Shield AI (replace with actual shipped items).
+
+#### 🧩 Key Technical Takeaway
+- Keep daily engineering logs tied to concrete verification checks (status codes, test runs, or schema/deploy diffs) so end-of-week reviews stay accurate.
+
+#### ⏭️ Next Up (Tomorrow's Focus)
+- [ ] Complete December 20 review and wrap up pending PRs/issues.
+
+---
+
+### 📅 December 20, 2026 — Technical Log & Takeaways
+#### ✅ Completed Today
+- **C Programming (`python-c-projects`)**: Reviewed pointer/memory edge cases and data structure implementations.
+- **Scam Shield AI**: Verified Flask endpoints, rate-limit logging, and Supabase health checks.
+- **Weekly Wrap-Up**: Consolidated December week-3 notes in `Daily-Learning-Journal`.
+
+#### 🧩 Key Technical Takeaway
+- Verifying deployment health and edge-case logs together catches silent regressions in auth, webhooks, and rate limits before new features land.
+
+#### ⏭️ Next Up (Tomorrow's Focus)
+- [ ] Plan final December sprint tasks and update `Goals.md` if needed.
