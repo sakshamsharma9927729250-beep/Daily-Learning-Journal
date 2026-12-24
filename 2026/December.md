@@ -378,5 +378,21 @@ I believe in learning by building, improving through challenges, and staying con
 #### 🧩 Key Technical Takeaway
 - Verifying deployment health and edge-case logs together catches silent regressions in auth, webhooks, and rate limits before new features land.
 
+- ---
+
+### 📅 December 24, 2026 — Technical Log & Takeaways
+
+#### ✅ Completed Today
+- **AI Agent Development (`agent_day1_2.py`)**: Upgraded the `google-genai` streaming script to support automatic function calling (`deployment_checklist`), interactive prompt input, and environment-variable validation.
+- **Scam Shield AI / Backend**: *(Add any Flask, Supabase, or Botpress updates you shipped today.)*
+- **Journal Maintenance**: Updated `2026/December.md` in `Daily-Learning-Journal`.
+
+#### 🧩 Key Technical Takeaway
+- Switching from single-shot `generate_content_stream` to `chats.create(...).send_message_stream(...)` with typed tool functions makes it straightforward to extend a CLI script into a multi-turn agent without rewriting the core loop.
+
+#### ⏭️ Next Up (Tomorrow's Focus)
+- [ ] Wrap `agent_day1_2.py` in a multi-turn CLI loop with `/exit` and `/clear` commands.
+- [ ] Review final December sprint items and update `Goals.md`.
+
 #### ⏭️ Next Up (Tomorrow's Focus)
 - [ ] Plan final December sprint tasks and update `Goals.md` if needed.
