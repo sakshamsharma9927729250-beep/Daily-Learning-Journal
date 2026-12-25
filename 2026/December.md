@@ -396,3 +396,23 @@ I believe in learning by building, improving through challenges, and staying con
 
 #### ⏭️ Next Up (Tomorrow's Focus)
 - [ ] Plan final December sprint tasks and update `Goals.md` if needed.
+
+#### ⏭️ Next Up (Tomorrow's Focus)
+- [x] Wrap `agent_day1_2.py` in a multi-turn CLI loop with `exit` / `quit` commands and clean up duplicate blocks.
+- [ ] Review final December sprint items and update `Goals.md`.
+
+---
+
+### 📅 December 25, 2026 — Technical Log & Takeaways
+
+#### ✅ Completed Today
+- **AI Agent Development (`agent_day1_2.py`)**: Cleaned up duplicate `if __name__ == "__main__":` blocks, removed stray UI/commit notes from the Python script, and implemented a `while True` multi-turn CLI loop with `exit`/`quit` handling.
+- **Scam Shield AI / Backend**: *(Add any Flask, Supabase, or Botpress updates you shipped today.)*
+- **Journal Maintenance**: Removed duplicate `Next Up` sections and updated `2026/December.md` in `Daily-Learning-Journal`.
+
+#### 🧩 Key Technical Takeaway
+- Keeping commit notes and UI snippets strictly out of source files prevents syntax errors, and encapsulating the streaming call inside a clean `while True` loop makes CLI testing smoother.
+
+#### ⏭️ Next Up (Tomorrow's Focus)
+- [ ] Move `chat = client.chats.create(...)` outside `ask_stream` to preserve conversation memory across turns.
+- [ ] Plan final December sprint tasks and update `Goals.md`.
