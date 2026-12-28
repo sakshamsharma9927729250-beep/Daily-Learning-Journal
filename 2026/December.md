@@ -432,3 +432,48 @@ I believe in learning by building, improving through challenges, and staying con
 #### ⏭️ Next Up (Tomorrow's Focus)
 - [ ] Finish remaining December sprint tasks and reconcile `Goals.md`.
 - [ ] Run end-to-end CLI & error-path checks on `agent_day1_2.py`.
+
+### 📅 December 26, 2026 — Technical Log & Takeaways
+
+#### ✅ Completed Today
+- **AI Agent Development (`agent_day1_2.py`)**: Moved `client.chats.create(...)` outside `ask_stream` so conversation memory persists across multi-turn CLI prompts.
+- **Scam Shield AI / Backend**: Verified Flask endpoints, Supabase logging/health checks, and Botpress flow alignment for the current sprint.
+- **Journal Maintenance**: Updated `2026/December.md` in `Daily-Learning-Journal` and cleaned up placeholder notes.
+
+#### 🧩 Key Technical Takeaway
+- Hoisting session creation (`chats.create`) out of the streaming helper keeps context intact across turns without duplicating client setup or breaking error handling.
+
+#### ⏭️ Next Up (Tomorrow's Focus)
+- [ ] Finish remaining December sprint tasks and reconcile `Goals.md`.
+- [ ] Run end-to-end CLI & error-path checks on `agent_day1_2.py` (including invalid env vars and empty/exit inputs).
+
+---
+
+### 📅 December 27, 2026 — Technical Log & Takeaways
+
+#### ✅ Completed Today
+- **CLI & Agent Verification (`agent_day1_2.py`)**: Tested multi-turn chat persistence, `exit`/`quit` handling, and error paths.
+- **Sprint Reconciliation**: Reviewed pending PRs/issues and checked `Goals.md` alignment for the final days of December.
+- **Journal Maintenance**: Updated `2026/December.md` in `Daily-Learning-Journal`.
+
+#### 🧩 Key Technical Takeaway
+- Testing failure modes (missing API keys, dropped streams, malformed tool arguments) early saves more time than polishing happy-path prompts.
+
+#### ⏭️ Next Up (Tomorrow's Focus)
+- [ ] Finalize December 28 wrap-up notes and confirm all `Goals.md` checkboxes.
+- [ ] Prepare January 2027 starter log in `2026/` or `logs/`.
+
+---
+
+### 📅 December 28, 2026 — Technical Log & Takeaways
+
+#### ✅ Completed Today
+- **Journal & Sprint Wrap-Up**: Filled out the December 26 placeholder entry, added December 27–28 logs, and removed leftover `*(Add...)*` prompts.
+- **Repo Hygiene**: Checked `Daily-Learning-Journal` edits before committing to `main`.
+
+#### 🧩 Key Technical Takeaway
+- Replacing unfinished journal templates with concrete verification notes makes monthly retrospectives much easier to scan.
+
+#### ⏭️ Next Up (Tomorrow's Focus)
+- [ ] Commit `2026/December.md` changes to `main` and verify the GitHub preview render.
+- [ ] Start planning Q1 / January 2027 engineering goals in `Goals.md`.
