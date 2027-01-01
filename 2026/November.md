@@ -209,3 +209,121 @@ File handling allows Python applications to preserve data beyond a single progra
 
 **Today's Progress:** Practiced JSON serialization, deserialization, and persistent data storage.
 
+## November 9, 2026 — Python CSV File Handling
+
+### Today's Focus
+Practiced reading and writing structured tabular data using Python's CSV module.
+
+### Key Learnings
+- Understood the purpose of CSV files.
+- Practiced using Python's `csv` module.
+- Used `csv.DictWriter()` to write records.
+- Used `writeheader()` and `writerows()` to store structured data.
+- Used `csv.DictReader()` to read records.
+- Explored how CSV files can be used for simple data storage.
+
+### Practical Implementation
+Created a student record management script that:
+- Stores student names and marks.
+- Writes records into a CSV file.
+- Reads saved records from the file.
+- Displays each student's information.
+
+### Key Takeaway
+CSV handling is useful when working with structured tabular data and exchanging data between applications.
+
+**Today's Progress:** Practiced CSV reading, writing, and structured data management.
+
+📚 Learning: Idempotency
+
+Idempotency is a property where executing the same operation multiple times produces the same final result as executing it once.
+
+It is important in APIs, payment systems, database operations, and retry mechanisms to prevent duplicate actions.
+
+Example: Updating a user's status to "active" multiple times should not create multiple users or duplicate records.
+
+📚 Learning: Race Conditions
+
+A race condition occurs when multiple processes or threads access or modify shared resources simultaneously, causing unpredictable results.
+
+It can lead to incorrect counters, inconsistent data, and unexpected application behavior.
+
+Solutions include locks, synchronization, atomic operations, and transaction management.
+
+📚 Learning: Caching
+
+Caching stores frequently accessed data temporarily to reduce response time and unnecessary database queries.
+
+Cache invalidation is the process of updating or removing stale cached data when the original data changes.
+
+A cache improves performance but requires proper consistency management.
+
+📚 Learning: Time Complexity
+
+Time complexity describes how an algorithm's execution time grows as the input size increases.
+
+Common complexities:
+O(1) — Constant
+O(log n) — Logarithmic
+O(n) — Linear
+O(n log n) — Linearithmic
+O(n²) — Quadratic
+
+Understanding Big O helps developers select scalable and efficient algorithms.
+
+# Daily Learning Journal — 23 November 2026
+
+## Topic: C Programming – Conditional Logic
+
+### Today's Learning
+- Studied conditional statements in C programming.
+- Practiced `if`, `if-else`, `else-if` ladder, and nested `if`.
+- Understood how conditions control program execution.
+- Practiced relational and logical operators.
+- Analyzed decision-making flow in programs.
+
+### Technical Concepts
+- Conditional branching
+- Boolean evaluation
+- Relational operators
+- Logical operators (`&&`, `||`, `!`)
+- Nested decision structures
+
+### Practical Implementation
+Implemented conditional programs to:
+- Identify even and odd numbers.
+- Evaluate conditions using relational operators.
+- Categorize marks into grades.
+- Apply multiple conditions using nested `if`.
+
+### Key Takeaway
+Conditional statements enable programs to make decisions dynamically based on input and logical conditions, forming the foundation of intelligent program flow.
+
+### Progress
+Continuing to strengthen C programming fundamentals through logic building, practical implementation, and structured coding practice.
+
+# Day 6 — C Programming Learning Log
+**Date:** 24 November 2026
+
+### Topics Covered
+- Introduction to functions in C
+- Library functions and user-defined functions
+- Function declaration, definition and calling
+- Parameters and arguments
+- Return types and return values
+- Code reusability and modular programming
+
+### Practical Work
+- Created a user-defined addition function.
+- Passed two integer arguments to a function.
+- Returned the calculated result to `main()`.
+- Practiced breaking program logic into reusable functions.
+
+### Key Learning
+Functions make programs modular, reusable, easier to debug and maintain. Instead of writing the same logic repeatedly, we can create a function and call it whenever required.
+
+### Learning Status
+Completed today's C programming practice and strengthened my understanding of modular programming and function-based logic.
+
+#C #Programming #LearningJourney #Functions #GitHub #CodeDaily
+
